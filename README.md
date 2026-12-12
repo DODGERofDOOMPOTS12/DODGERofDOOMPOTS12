@@ -6,8 +6,7 @@
 
 '' Have you ever heard a tune so catchy that it nestles its way in your brain? ''
 
-Favorite Songs (right now):<img width="498" height="374" alt="IMG_3927" src="https://github.com/user-attachments/assets/5616f004-55ca-434f-b924-485a45d65129" />
-<img width="498" height="374" alt="IMG_3927" src="https://github.com/user-attachments/assets/73d3676a-bce1-416e-b300-78b43ef16a06" />
+Favorite Songs (right now):
 ｡･:*:･ﾟ★,｡･:*:･ﾟ☆
 - ୨୧ 
 ｡･:*:･ﾟ★,｡･:*:･ﾟ☆
